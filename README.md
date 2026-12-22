@@ -1,30 +1,15 @@
-
-<sub>SOFTWARE DEVELOPMENT / ISTANBUL, TR</sub>
-
 # İbrahim Bacak
 
-**Computer Programming Student**
+I study Computer Programming at **Istanbul Kent University**. At **42 Istanbul**, I worked with C and Shell during the Piscine and completed nine Python modules in the Discovery Piscine.
 
-*Learning by building. Growing through challenges.*
+### Selected work
 
----
+| Project | What I worked on |
+| :--- | :--- |
+| [42 Istanbul Piscine](https://github.com/ibrahimbacak/42-istanbul-piscine) | 30 C exercises on pointers, strings and loops, plus 6 Shell exercises. For the Rush team project, we wrote C programs that draw rectangles using characters. |
+| [42 Discovery Piscine](https://github.com/ibrahimbacak/42-discovery_piscine) | 41 Python exercises across 9 modules, from simple output to programs that process command-line arguments and filter dictionaries. |
 
-### About
-
-Computer Programming student at Istanbul Kent University with hands-on experience in peer-to-peer learning at 42 Istanbul.
-
-Passionate about software development, technology and problem-solving. Focused on continuous learning and building practical solutions.
-
-### Education & Experience
-
-**Istanbul Kent University**  
-Computer Programming
-
-**42 Istanbul**  
-Piscine & Python Discovery Piscine  
-Project-based learning and collaborative problem-solving.
-
-### Tech Stack
+### Languages and tools
 
 ![C](https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=79C0FF)
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=79C0FF)
@@ -34,13 +19,4 @@ Project-based learning and collaborative problem-solving.
 ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=79C0FF)
 ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=79C0FF)
 
-### Selected Work
-
-| Repository | Focus |
-| :--- | :--- |
-| [42 Istanbul Piscine](https://github.com/ibrahimbacak/42-istanbul-piscine) | C, Shell & Problem-solving |
-| [42 Discovery Piscine](https://github.com/ibrahimbacak/42-discovery-piscine) | Python & Programming Fundamentals |
-
----
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=79C0FF)](https://www.linkedin.com/in/ibrahimbacak)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ibrahimbacak)
