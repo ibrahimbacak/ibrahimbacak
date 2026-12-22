@@ -39,7 +39,6 @@ Project-based learning and collaborative problem-solving.
 | Repository | Focus |
 | :--- | :--- |
 | [42 Istanbul Piscine](https://github.com/ibrahimbacak/42-istanbul-piscine) | C, Shell & Problem-solving |
-
 | [42 Discovery Piscine](https://github.com/ibrahimbacak/42-discovery-piscine) | Python & Programming Fundamentals |
 
 ---
